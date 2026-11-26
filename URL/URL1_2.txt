@@ -1,2 +1,2 @@
-MediaPipe Tasks
+Exploring Google MediaPipe Tasks: Face Landmark Detection, Object Detection and Holistic Landmark Tracking
 https://drluarn.github.io/

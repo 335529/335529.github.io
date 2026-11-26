@@ -6,21 +6,26 @@
 
 name=Efe Senyuva
 
-title1=Best Tennis Coach (All times)
+title1=MBA Student – International Management
 
-title2=
-expertise=Project Management
+title2=AI & Digital Innovation Enthusiast
 
-education=Bilkent University, Turkey
+expertise=Project Management, Product Operations, AI Applications
+
+education=Hochschule Pforzheim – MBA International Management; Bilkent University – BA Tourism and Hotel Management; Istanbul Bilgi University – MBA
 
 email=efesnyv@gmail.com
+
 linkedin=
 
-about1
-about2=
-about3=
-about4=
+about1=MBA student at Hochschule Pforzheim with a background in Tourism and Hotel Management.
+
+about2=Experienced in project management, product operations, and customer experience.
+
+about3=Exploring practical applications of artificial intelligence, automation, and digital innovation.
+
+about4=Interested in connecting technology, business strategy, and real-world applications.
 
 phone=
 
-location=
+location=Pforzheim, Germany
